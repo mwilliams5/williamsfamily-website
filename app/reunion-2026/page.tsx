@@ -93,6 +93,7 @@ export default function Reunion2026Page() {
           alt="Williams Family Reunion 2026"
           width={1200}
           height={700}
+          unoptimized
           className="w-full object-cover max-h-[520px]"
           priority
         />

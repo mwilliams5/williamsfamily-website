@@ -111,6 +111,7 @@ export default function HomePage() {
                 alt="Williams Family Reunion 2026 — All of us!"
                 width={1200}
                 height={600}
+                unoptimized
                 className="w-full object-cover max-h-[420px]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />

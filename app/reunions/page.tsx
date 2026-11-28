@@ -50,6 +50,7 @@ export default function ReunionsPage() {
                   src="/photos/reunion-2026/2026RamboReunion-9696.jpg"
                   alt="Williams Family Reunion 2026"
                   fill
+                  unoptimized
                   className="object-cover"
                 />
               </div>

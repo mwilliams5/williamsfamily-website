@@ -52,8 +52,8 @@ export default function PhotoGallery({ photos, basePath, altPrefix = "Family pho
               src={`${basePath}/${photo}`}
               alt={`${altPrefix} ${i + 1}`}
               fill
+              unoptimized
               className="object-cover group-hover:scale-105 transition-transform duration-300"
-              sizes="(max-width: 768px) 50vw, 33vw"
             />
           </button>
         ))}
