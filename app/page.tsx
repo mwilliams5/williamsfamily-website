@@ -23,6 +23,8 @@ function getWeekNumber(date: Date): number {
 const weekIndex = (new Date().getFullYear() * 53 + getWeekNumber(new Date())) % allRecipes.length;
 const featuredRecipe = allRecipes[weekIndex];
 
+export const revalidate = 86400; // regenerate once per day
+
 export const metadata: Metadata = {
   title: "Home",
   description: "Welcome to the Williams Family website.",
